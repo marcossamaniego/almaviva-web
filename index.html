@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlmaViva Café, Reserva Samaniego | Café de Chiapas</title>
+<meta name="description" content="Café 100% arábica de Chiapas, cultivado a 1,200 msnm y de tueste medio. En grano o molido para tu cafetera. Entregas en Monterrey y Monclova, pedidos por WhatsApp.">
+<link rel="canonical" href="https://almaviva.cafe/">
+<meta name="theme-color" content="#c4a77d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://almaviva.cafe/">
+<meta property="og:title" content="AlmaViva Café, Reserva Samaniego">
+<meta property="og:description" content="Café de altura de Chiapas, en grano o molido para tu cafetera. Pide por WhatsApp.">
+<meta property="og:image" content="https://almaviva.cafe/assets/844360186_1903271907709554_6936819149485122766_n%201.jpg">
+<link rel="icon" href="assets/WhatsApp%20Image%202026-04-06%20at%206.59.32%20PM.jpeg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header class="barra">
+  <a href="#contenido" class="barra-marca">AlmaViva</a>
+  <nav aria-label="Secciones">
+    <a href="#origen">Origen</a>
+    <a href="#pedido">Presentaciones</a>
+    <a href="#preparacion">Preparación</a>
+    <a href="#preguntas">Preguntas</a>
+  </nav>
+</header>
+
+<main id="contenido">
+  <section class="portada">
+    <div class="portada-texto">
+      <img class="logo" src="assets/WhatsApp%20Image%202026-04-06%20at%206.59.32%20PM.jpeg" alt="AlmaViva Café, tradición que despierta" width="276" height="311">
+      <h1>Café de altura de Chiapas, molido para tu cafetera</h1>
+      <p>100% arábica, tueste medio, cultivado a 1,200 metros por una cooperativa. Lo recibes en grano o con la molienda que necesitas.</p>
+      <a class="boton" href="https://wa.me/528186885078?text=Hola%2C%20quiero%20pedir%20caf%C3%A9%20AlmaViva.">Pedir por WhatsApp</a>
+    </div>
+    <div class="portada-foto"><img src="assets/844360186_1903271907709554_6936819149485122766_n%201.jpg" alt="Bolsa kraft de 500 g de café AlmaViva junto a granos tostados y cerezas de café" width="1092" height="1440" fetchpriority="high"></div>
+  </section>
+
+  <section class="origen" id="origen">
+    <div class="origen-foto"><img src="assets/626940600_1685278762842204_612033599839173671_n.jpg" alt="Granos de café tostado, una cuchara de madera y un espresso" width="960" height="952" loading="lazy"></div>
+    <div class="origen-texto">
+      <h2>Viene de una cooperativa cafetalera en Chiapas</h2>
+      <p>La cooperativa cultiva la tierra con respeto, a 1,200 metros sobre el nivel del mar. A esa altura el grano madura despacio y desarrolla más sabor.</p>
+      <p>Compramos con trato directo y pago justo a productores. Así sabemos de dónde viene cada bolsa, y tú también.</p>
+      <p>Lo llevamos a un tueste medio para lograr una taza equilibrada. Lo encuentras en la bolsa como Reserva Samaniego.</p>
+    </div>
+  </section>
+
+  <section class="pedido" id="pedido">
+    <div class="pedido-intro">
+      <h2>Marca tu bolsa</h2>
+      <p>Elige tamaño y molienda en la etiqueta. Tu pedido se escribe solo en WhatsApp y ahí confirmamos entrega y pago.</p>
+      <dl class="guia">
+        <div><dt>Grano</dt><dd>Si tienes molino. Es como más dura el aroma.</dd></div>
+        <div><dt>Grueso</dt><dd>Prensa francesa y café de olla.</dd></div>
+        <div><dt>Medio</dt><dd>Cafetera americana y filtro (V60, Chemex).</dd></div>
+        <div><dt>Fino</dt><dd>Máquina de espresso.</dd></div>
+      </dl>
+    </div>
+
+    <form class="etiqueta" id="etiqueta">
+      <img src="assets/WhatsApp%20Image%202026-04-06%20at%206.59.32%20PM.jpeg" alt="" width="276" height="311" loading="lazy">
+      <div class="ficha">
+        <p>100% arábica</p>
+        <p>Tueste medio</p>
+        <p class="doble"><span>1,200 msnm</span><span>Chiapas</span></p>
+        <fieldset>
+          <legend>Tamaño</legend>
+          <label><input type="radio" name="tamano" value="340 g">340 g</label>
+          <label><input type="radio" name="tamano" value="500 g" checked>500 g</label>
+          <label><input type="radio" name="tamano" value="1 kg">1 kg</label>
+        </fieldset>
+        <fieldset class="dos">
+          <legend>Molienda</legend>
+          <label><input type="radio" name="molienda" value="molienda fina (espresso)">Fino</label>
+          <label><input type="radio" name="molienda" value="molienda gruesa (prensa francesa)">Grueso</label>
+          <label><input type="radio" name="molienda" value="molienda media (americana o filtro)" checked>Medio</label>
+          <label><input type="radio" name="molienda" value="grano entero">Grano</label>
+        </fieldset>
+        <p class="precio" id="precio" aria-live="polite">$250 la bolsa de 500 g</p>
+      </div>
+      <a class="boton" id="pedir" href="https://wa.me/528186885078?text=Hola%2C%20quiero%20pedir%20una%20bolsa%20de%20500%20g%20de%20caf%C3%A9%20AlmaViva%2C%20molienda%20media%20(americana%20o%20filtro).">Pedir esta bolsa</a>
+    </form>
+  </section>
+
+  <section class="preparacion" id="preparacion">
+    <h2>Cómo prepararlo en casa</h2>
+    <p class="entrada">Son puntos de partida. Si te queda amargo, muele más grueso; si te queda ácido o aguado, muele más fino.</p>
+    <div class="tabla">
+    <table>
+      <thead><tr><th scope="col">Método</th><th scope="col">Molienda</th><th scope="col">Café</th><th scope="col">Agua</th><th scope="col">Tiempo</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Cafetera americana</th><td data-t="Molienda">Media</td><td data-t="Café">30 g</td><td data-t="Agua">500 ml</td><td data-t="Tiempo">El ciclo de tu cafetera</td></tr>
+        <tr><th scope="row">Filtro (V60)</th><td data-t="Molienda">Media</td><td data-t="Café">15 g</td><td data-t="Agua">250 ml, casi hirviendo</td><td data-t="Tiempo">3 minutos</td></tr>
+        <tr><th scope="row">Prensa francesa</th><td data-t="Molienda">Gruesa</td><td data-t="Café">30 g</td><td data-t="Agua">450 ml, casi hirviendo</td><td data-t="Tiempo">4 minutos</td></tr>
+        <tr><th scope="row">Espresso doble</th><td data-t="Molienda">Fina</td><td data-t="Café">18 g</td><td data-t="Agua">36 g en taza</td><td data-t="Tiempo">25 a 30 segundos</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="preguntas" id="preguntas">
+    <h2>Preguntas frecuentes</h2>
+    <div>
+      <details><summary>¿A dónde entregan?</summary><p>A Monterrey y Monclova. En Monterrey, la entrega es gratis en Centro y Cumbres; para otras zonas, consulta el costo por WhatsApp.</p></details>
+      <details><summary>¿Qué molienda pido si no sé cuál usar?</summary><p>Dinos por WhatsApp qué cafetera tienes y la elegimos contigo. Si usas una americana de filtro, pide molienda media.</p></details>
+      <details><summary>¿Cómo guardo el café?</summary><p>En su bolsa bien cerrada o en un frasco hermético, en un lugar fresco, seco y sin luz. No hace falta refrigerarlo.</p></details>
+      <details><summary>¿Qué precio tienen las bolsas?</summary><p>La de 500 g cuesta $250. Pregunta por WhatsApp el precio de las de 340 g y 1 kg.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="assets/WhatsApp%20Image%202026-04-06%20at%206.59.32%20PM.jpeg" alt="AlmaViva Café" width="276" height="311" loading="lazy">
+  <div><h2>Pedidos</h2><p><a href="https://wa.me/528186885078?text=Hola%2C%20quiero%20pedir%20caf%C3%A9%20AlmaViva.">WhatsApp 81 8688 5078</a></p></div>
+  <div><h2>Síguenos</h2><p><a href="https://www.instagram.com/almaviva_cafe/" rel="noopener">Instagram: @almaviva_cafe</a></p><p><a href="https://www.facebook.com/profile.php?id=61593987340589" rel="noopener">Facebook: AlmaViva.Café</a></p></div>
+  <div><h2>Entregas</h2><p>Monterrey, gratis en Centro y Cumbres</p><p>Monclova</p></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
