@@ -1,126 +1,186 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es-MX">
 <head>
 <meta charset="utf-8">
+<title>Almaviva Café | Café de Chiapas</title>
+<meta name="description" content="Café 100% arábica de Chiapas, tueste medio, en grano o molido para tu cafetera. Entregas en Monterrey y Monclova. Pide por WhatsApp.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AlmaViva Café, Reserva Samaniego | Café de Chiapas</title>
-<meta name="description" content="Café 100% arábica de Chiapas, cultivado a 1,200 msnm y de tueste medio. En grano o molido para tu cafetera. Entregas en Monterrey y Monclova, pedidos por WhatsApp.">
+<meta name="theme-color" content="#e8d6c5">
 <link rel="canonical" href="https://almaviva.cafe/">
-<meta name="theme-color" content="#c4a77d">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:url" content="https://almaviva.cafe/">
-<meta property="og:title" content="AlmaViva Café, Reserva Samaniego">
-<meta property="og:description" content="Café de altura de Chiapas, en grano o molido para tu cafetera. Pide por WhatsApp.">
-<meta property="og:image" content="https://almaviva.cafe/assets/844360186_1903271907709554_6936819149485122766_n%201.jpg">
-<link rel="icon" href="assets/WhatsApp%20Image%202026-04-06%20at%206.59.32%20PM.jpeg">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Almaviva Café">
+<meta property="og:description" content="Solo café. 100% arábica, tueste medio, de Chiapas. Pide por WhatsApp.">
+<meta property="og:image" content="https://almaviva.cafe/compartir.jpg">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--tinta:#1a120d;--gris:#6e645d;--cafe:#4a2a18;--noche:#120c08;--kraft:#b29f77}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--tinta);font:400 19px/1.5 "Inter Tight",-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,p{margin:0}
+h1,h2{font-weight:600;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(44px,7vw,96px)}
+.sub{font-size:clamp(20px,2vw,27px);line-height:1.35;letter-spacing:-.01em;color:var(--gris);text-wrap:balance}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border-radius:99px;background:var(--cafe);color:#fff;font-weight:500;text-decoration:none;transition:background .2s}
+.boton:hover{background:var(--tinta)}
+:focus-visible{outline:3px solid var(--kraft);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<a class="saltar" href="#contenido">Ir al contenido</a>
 
-<header class="barra">
-  <a href="#contenido" class="barra-marca">AlmaViva</a>
-  <nav aria-label="Secciones">
-    <a href="#origen">Origen</a>
-    <a href="#pedido">Presentaciones</a>
-    <a href="#preparacion">Preparación</a>
-    <a href="#preguntas">Preguntas</a>
-  </nav>
+<style>
+.inicio{position:relative;min-height:clamp(600px,56vw,100svh);display:flex;align-items:center;background:#e8d6c5 url(escena.jpg) 100% 100%/cover no-repeat}
+.inicio .texto{width:52%;padding:40px 0 clamp(120px,15vw,240px) max(6vw,24px)}
+.inicio .logo{width:clamp(96px,8vw,124px);height:auto}
+h1{font-size:clamp(64px,8.6vw,150px);margin-top:clamp(24px,3vw,44px)}
+.inicio .sub{margin-top:18px;color:#54463c}
+.compra{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:30px}
+.escena-movil{display:none}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+.inicio{display:block;min-height:0;background:#e2cfc0;text-align:center}
+.inicio .texto{width:auto;padding:32px 20px 0;position:relative;z-index:1}
+.inicio .logo{margin-inline:auto}
+.compra{flex-direction:column}
+.escena-movil{display:block;width:100%;height:auto;margin-top:-22vw;-webkit-mask:linear-gradient(transparent,#000 26%);mask:linear-gradient(transparent,#000 26%)}
+}
+</style>
+<header class="inicio">
+  <div class="texto">
+    <img class="logo" src="logo.svg" alt="Almaviva Café, tradición que despierta" width="431" height="560">
+    <h1>Solo café.</h1>
+    <p class="sub">100% arábica. Tueste medio. De Chiapas.</p>
+    <div class="compra"><a class="boton" href="#pedir">Pedir</a><span>$250 la bolsa de 500 g</span></div>
+  </div>
+  <img class="escena-movil" src="escena-movil.jpg" alt="Una taza humeante junto a la bolsa de 500 g de Almaviva Café, sobre una mesa de madera" width="1260" height="1322">
 </header>
 
-<main id="contenido">
-  <section class="portada">
-    <div class="portada-texto">
-      <img class="logo" src="assets/WhatsApp%20Image%202026-04-06%20at%206.59.32%20PM.jpeg" alt="AlmaViva Café, tradición que despierta" width="276" height="311">
-      <h1>Café de altura de Chiapas, molido para tu cafetera</h1>
-      <p>100% arábica, tueste medio, cultivado a 1,200 metros por una cooperativa. Lo recibes en grano o con la molienda que necesitas.</p>
-      <a class="boton" href="https://wa.me/528186885078?text=Hola%2C%20quiero%20pedir%20caf%C3%A9%20AlmaViva.">Pedir por WhatsApp</a>
-    </div>
-    <div class="portada-foto"><img src="assets/844360186_1903271907709554_6936819149485122766_n%201.jpg" alt="Bolsa kraft de 500 g de café AlmaViva junto a granos tostados y cerezas de café" width="1092" height="1440" fetchpriority="high"></div>
-  </section>
+<main>
+<style>
+.altura{background:var(--noche);color:#fff;text-align:center;padding-top:clamp(90px,12vw,180px)}
+.altura h2{font-size:clamp(48px,12.5vw,176px)}
+.altura .sub{color:#c9bda6;max-width:25em;margin:22px auto 0;padding:0 20px}
+.altura img{width:100%;height:clamp(240px,36vw,560px);object-fit:cover;object-position:74% 100%;margin-top:clamp(10px,2vw,30px)}
+</style>
+<section class="altura">
+  <h2>1,200 metros.</h2>
+  <p class="sub">Ahí lo cultivan pequeños caficultores de Yajalón, Chiapas. Trato directo y pago justo a productores.</p>
+  <img src="curvas.svg" alt="">
+</section>
 
-  <section class="origen" id="origen">
-    <div class="origen-foto"><img src="assets/626940600_1685278762842204_612033599839173671_n.jpg" alt="Granos de café tostado, una cuchara de madera y un espresso" width="960" height="952" loading="lazy"></div>
-    <div class="origen-texto">
-      <h2>Viene de una cooperativa cafetalera en Chiapas</h2>
-      <p>La cooperativa cultiva la tierra con respeto, a 1,200 metros sobre el nivel del mar. A esa altura el grano madura despacio y desarrolla más sabor.</p>
-      <p>Compramos con trato directo y pago justo a productores. Así sabemos de dónde viene cada bolsa, y tú también.</p>
-      <p>Lo llevamos a un tueste medio para lograr una taza equilibrada. Lo encuentras en la bolsa como Reserva Samaniego.</p>
-    </div>
-  </section>
+<style>
+.mesa{background:#efe7dc;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center}
+.mesa div{padding:60px 20px 60px max(5vw,20px)}
+.mesa h2{font-size:clamp(44px,6vw,88px)}
+.mesa .sub{margin-top:24px;max-width:21em;color:#5d5048}
+.mesa .firma{margin-top:24px;font-weight:500}
+.mesa img{width:100%;height:clamp(560px,62vw,900px);object-fit:cover;object-position:62% 100%}
+@media(max-width:760px){.mesa{grid-template-columns:minmax(0,1fr)}.mesa div{padding:88px 24px 48px;text-align:center}.mesa .sub{margin-inline:auto}.mesa img{height:auto;aspect-ratio:.86}}
+</style>
+<section class="mesa">
+  <div>
+    <h2>El de mi casa.</h2>
+    <p class="sub">La bolsa dice “Reserva Samaniego” porque es el café que sirvo en mi mesa. Ahora también puede estar en la tuya.</p>
+    <p class="firma">Marcos Samaniego</p>
+  </div>
+  <img src="mesa.jpg" alt="Una taza humeante de café junto a la bolsa de Almaviva, con las montañas al fondo">
+</section>
 
-  <section class="pedido" id="pedido">
-    <div class="pedido-intro">
-      <h2>Marca tu bolsa</h2>
-      <p>Elige tamaño y molienda en la etiqueta. Tu pedido se escribe solo en WhatsApp y ahí confirmamos entrega y pago.</p>
-      <dl class="guia">
-        <div><dt>Grano</dt><dd>Si tienes molino. Es como más dura el aroma.</dd></div>
-        <div><dt>Grueso</dt><dd>Prensa francesa y café de olla.</dd></div>
-        <div><dt>Medio</dt><dd>Cafetera americana y filtro (V60, Chemex).</dd></div>
-        <div><dt>Fino</dt><dd>Máquina de espresso.</dd></div>
-      </dl>
-    </div>
+<style>
+.historia{padding:clamp(96px,12vw,180px) max(5vw,20px) 0;text-align:center}
+.historia .foto{max-width:1240px;margin:clamp(44px,5vw,72px) auto 0;aspect-ratio:16/9;background:#f6f3ef;display:grid;place-content:center;padding:20px;color:var(--gris)}
+.historia .texto{max-width:640px;min-height:220px;margin:clamp(36px,4vw,56px) auto 0;display:grid;place-content:center;color:var(--gris)}
+@media(max-width:760px){.historia .foto{aspect-ratio:4/5}}
+</style>
+<!-- Historia: pendiente y oculta. Quita "hidden" cuando esté lista. Cambia el contenido de .foto por una <img> y el de .texto por los párrafos. -->
+<section class="historia" id="historia" hidden>
+  <h2>Nuestra historia.</h2>
+  <div class="foto">Espacio para tu foto</div>
+  <div class="texto">Espacio para tu historia</div>
+</section>
 
-    <form class="etiqueta" id="etiqueta">
-      <img src="assets/WhatsApp%20Image%202026-04-06%20at%206.59.32%20PM.jpeg" alt="" width="276" height="311" loading="lazy">
-      <div class="ficha">
-        <p>100% arábica</p>
-        <p>Tueste medio</p>
-        <p class="doble"><span>1,200 msnm</span><span>Chiapas</span></p>
-        <fieldset>
-          <legend>Tamaño</legend>
-          <label><input type="radio" name="tamano" value="340 g">340 g</label>
-          <label><input type="radio" name="tamano" value="500 g" checked>500 g</label>
-          <label><input type="radio" name="tamano" value="1 kg">1 kg</label>
-        </fieldset>
-        <fieldset class="dos">
-          <legend>Molienda</legend>
-          <label><input type="radio" name="molienda" value="molienda fina (espresso)">Fino</label>
-          <label><input type="radio" name="molienda" value="molienda gruesa (prensa francesa)">Grueso</label>
-          <label><input type="radio" name="molienda" value="molienda media (americana o filtro)" checked>Medio</label>
-          <label><input type="radio" name="molienda" value="grano entero">Grano</label>
-        </fieldset>
-        <p class="precio" id="precio" aria-live="polite">$250 la bolsa de 500 g</p>
-      </div>
-      <a class="boton" id="pedir" href="https://wa.me/528186885078?text=Hola%2C%20quiero%20pedir%20una%20bolsa%20de%20500%20g%20de%20caf%C3%A9%20AlmaViva%2C%20molienda%20media%20(americana%20o%20filtro).">Pedir esta bolsa</a>
-    </form>
-  </section>
+<style>
+.pedir{padding:clamp(96px,12vw,180px) 20px;text-align:center}
+.pedir form{max-width:760px;margin:clamp(44px,5vw,72px) auto 0}
+fieldset{border:0;margin:0 0 40px;padding:0}
+legend{padding:0;margin:0 auto 16px;color:var(--gris)}
+.op{display:grid;gap:12px}
+.tres{grid-template-columns:repeat(3,minmax(0,1fr))}.dos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.op label{position:relative;display:grid;place-content:center;min-height:84px;padding:12px 8px;border-radius:18px;box-shadow:inset 0 0 0 1px #d5cec7;cursor:pointer;font-weight:500;line-height:1.3;transition:box-shadow .15s}
+.op label:hover{box-shadow:inset 0 0 0 1px var(--gris)}
+.op label:has(:checked){box-shadow:inset 0 0 0 2px var(--cafe)}
+.op label:has(:focus-visible){outline:3px solid var(--kraft);outline-offset:3px}
+.op input{position:absolute;opacity:0;pointer-events:none}
+.op small{display:block;font-size:16px;font-weight:400;color:var(--gris)}
+#precio{font-size:clamp(30px,4vw,48px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+#detalle{color:var(--gris);margin:8px 0 26px}
+</style>
+<section class="pedir" id="pedir">
+  <h2>Elige la tuya.</h2>
+  <form id="f">
+    <fieldset><legend>Tamaño</legend><div class="op tres">
+      <label><input type="radio" id="t340" name="t" value="340 g">340 g</label>
+      <label><input type="radio" id="t500" name="t" value="500 g" checked>500 g</label>
+      <label><input type="radio" id="t1k" name="t" value="1 kg">1 kg</label>
+    </div></fieldset>
+    <fieldset><legend>¿Cómo lo preparas?</legend><div class="op dos">
+      <label><input type="radio" id="m1" name="m" value="molienda media" checked><span>Cafetera o filtro<small>Molienda media</small></span></label>
+      <label><input type="radio" id="m2" name="m" value="molienda gruesa"><span>Prensa u olla<small>Molienda gruesa</small></span></label>
+      <label><input type="radio" id="m3" name="m" value="molienda fina"><span>Espresso<small>Molienda fina</small></span></label>
+      <label><input type="radio" id="m4" name="m" value="en grano"><span>Tengo molino<small>En grano</small></span></label>
+    </div></fieldset>
+    <div aria-live="polite"><p id="precio">$250</p><p id="detalle">500 g, molienda media</p></div>
+    <a class="boton" id="wa" href="https://wa.me/528186885078?text=Hola%2C%20quiero%20pedir%20una%20bolsa%20de%20500%20g%20de%20caf%C3%A9%20Almaviva%2C%20molienda%20media.">Pedir por WhatsApp</a>
+  </form>
+</section>
 
-  <section class="preparacion" id="preparacion">
-    <h2>Cómo prepararlo en casa</h2>
-    <p class="entrada">Son puntos de partida. Si te queda amargo, muele más grueso; si te queda ácido o aguado, muele más fino.</p>
-    <div class="tabla">
-    <table>
-      <thead><tr><th scope="col">Método</th><th scope="col">Molienda</th><th scope="col">Café</th><th scope="col">Agua</th><th scope="col">Tiempo</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Cafetera americana</th><td data-t="Molienda">Media</td><td data-t="Café">30 g</td><td data-t="Agua">500 ml</td><td data-t="Tiempo">El ciclo de tu cafetera</td></tr>
-        <tr><th scope="row">Filtro (V60)</th><td data-t="Molienda">Media</td><td data-t="Café">15 g</td><td data-t="Agua">250 ml, casi hirviendo</td><td data-t="Tiempo">3 minutos</td></tr>
-        <tr><th scope="row">Prensa francesa</th><td data-t="Molienda">Gruesa</td><td data-t="Café">30 g</td><td data-t="Agua">450 ml, casi hirviendo</td><td data-t="Tiempo">4 minutos</td></tr>
-        <tr><th scope="row">Espresso doble</th><td data-t="Molienda">Fina</td><td data-t="Café">18 g</td><td data-t="Agua">36 g en taza</td><td data-t="Tiempo">25 a 30 segundos</td></tr>
-      </tbody>
-    </table>
-    </div>
-  </section>
-
-  <section class="preguntas" id="preguntas">
-    <h2>Preguntas frecuentes</h2>
-    <div>
-      <details><summary>¿A dónde entregan?</summary><p>A Monterrey y Monclova. En Monterrey, la entrega es gratis en Centro y Cumbres; para otras zonas, consulta el costo por WhatsApp.</p></details>
-      <details><summary>¿Qué molienda pido si no sé cuál usar?</summary><p>Dinos por WhatsApp qué cafetera tienes y la elegimos contigo. Si usas una americana de filtro, pide molienda media.</p></details>
-      <details><summary>¿Cómo guardo el café?</summary><p>En su bolsa bien cerrada o en un frasco hermético, en un lugar fresco, seco y sin luz. No hace falta refrigerarlo.</p></details>
-      <details><summary>¿Qué precio tienen las bolsas?</summary><p>La de 500 g cuesta $250. Pregunta por WhatsApp el precio de las de 340 g y 1 kg.</p></details>
-    </div>
-  </section>
+<style>
+.entrega{background:#f6f3ef;text-align:center;padding:clamp(88px,11vw,160px) 20px}
+.entrega .sub{max-width:27em;margin:24px auto 0}
+</style>
+<section class="entrega">
+  <h2>Hasta tu puerta.</h2>
+  <p class="sub">En Monterrey, gratis en Centro y Cumbres; otras zonas, consulta el costo. También entregamos en Monclova.</p>
+</section>
 </main>
 
+<style>
+footer{background:var(--noche);color:#f6efe2;display:grid;justify-items:center;gap:36px;padding:clamp(64px,7vw,100px) 20px}
+footer img{width:150px;height:auto}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 32px}
+footer a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+footer a:hover{text-decoration:underline;text-underline-offset:5px}
+</style>
 <footer>
-  <img src="assets/WhatsApp%20Image%202026-04-06%20at%206.59.32%20PM.jpeg" alt="AlmaViva Café" width="276" height="311" loading="lazy">
-  <div><h2>Pedidos</h2><p><a href="https://wa.me/528186885078?text=Hola%2C%20quiero%20pedir%20caf%C3%A9%20AlmaViva.">WhatsApp 81 8688 5078</a></p></div>
-  <div><h2>Síguenos</h2><p><a href="https://www.instagram.com/almaviva_cafe/" rel="noopener">Instagram: @almaviva_cafe</a></p><p><a href="https://www.facebook.com/almaviva.cafe" rel="noopener">Facebook: AlmaViva.Café</a></p></div>
-  <div><h2>Entregas</h2><p>Monterrey, gratis en Centro y Cumbres</p><p>Monclova</p></div>
+  <img src="logo-claro.svg" alt="Almaviva Café, tradición que despierta" width="431" height="560">
+  <nav aria-label="Contacto y redes">
+    <a href="https://wa.me/528186885078">WhatsApp 81 8688 5078</a>
+    <a href="https://www.instagram.com/almaviva_cafe/">Instagram</a>
+    <a href="https://www.facebook.com/almaviva.cafe">Facebook</a>
+  </nav>
 </footer>
-<script src="script.js" defer></script>
+
+<script>
+{
+  // Para publicar otro precio, agrégalo aquí: '1 kg': '$000'
+  const PRECIOS = { '500 g': '$250' };
+  const f = document.getElementById('f'), $ = i => document.getElementById(i), hot = window.claude?.hot;
+  const pinta = () => {
+    const t = f.elements.t.value, m = f.elements.m.value;
+    $('precio').textContent = PRECIOS[t] || 'Precio por WhatsApp';
+    $('detalle').textContent = t + ', ' + m;
+    $('wa').href = 'https://wa.me/528186885078?text=' + encodeURIComponent(`Hola, quiero pedir una bolsa de ${t} de café Almaviva, ${m}.`);
+  };
+  const inicia = d => { if (d?.t) { f.elements.t.value = d.t; f.elements.m.value = d.m; } pinta(); };
+  f.addEventListener('change', pinta);
+  f.addEventListener('submit', e => e.preventDefault());
+  hot?.snapshot?.(() => ({ t: f.elements.t.value, m: f.elements.m.value }));
+  hot?.ready ? hot.ready(inicia) : inicia(hot?.data);
+}
+</script>
 </body>
 </html>
